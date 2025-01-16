@@ -1,6 +1,0 @@
-### [[Client|Client]]  
-### [[Auth-server|Auth-server]]  
-### [[Common|Common]]  
-### [[Server|Server]]  
-### [[Converse|Converse]]  
-### [[World-generator|World-generator]]
