@@ -1,0 +1,1 @@
+Converse manages conversations, which can be envisioned as navigating a knowledge graph between players.
