@@ -1,0 +1,1 @@
+The world-generator creates random terrain to populate worlds for the server. You will not need to worry about this package initially.
