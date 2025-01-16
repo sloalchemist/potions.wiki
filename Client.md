@@ -1,0 +1,1 @@
+The client is the static HTML/JS presentation layer for the game. It communicates with the auth-server to retrieve credentials and opens a WebSocket to Ably to communicate with a game server.
