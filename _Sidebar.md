@@ -1,1 +1,1 @@
-[Home](https://github.com/sloalchemist/potions/wiki)
+[[Home|Home]]
