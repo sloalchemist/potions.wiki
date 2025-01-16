@@ -1,0 +1,1 @@
+The auth-server is a web server that the client interacts with to retrieve credentials for a game world.
