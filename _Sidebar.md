@@ -1,4 +1,4 @@
 [[Home|Home]]  
-[[Packages|Packages]]  
+[[Packages|Package Documentation]]  
 [[Install & Run|Installation and Running]]   
 [[Contribution|Contribution Standards]]   
