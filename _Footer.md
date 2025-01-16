@@ -2,4 +2,4 @@
 
 ### **The Potions Wiki**   
 #### [[Home|Home]]   
-#### [[Packages|Packages]]   
+#### [[Packages|Package Documentation]]   
