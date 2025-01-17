@@ -9,19 +9,22 @@ Inventory should be 5 slots, unstackable (currently, our item system could not c
 3 tiers of potions:
 
 Beginner: *require one ingredient*   
-	[[Red Potion|Red Potion]]   
-	[[Blue Potion|Blue Potion]]   
-	[[Green Potion|Green Potion]]   
 
-#### Intermediate: *require three ingredients (2 basic potions + a catalyst)*   
-	Orange Potion (Red, Green, Sunflower) Increase damage dealt for 2 min   
-	Purple Potion (Red, Blue, Lightning Bloom) Decreases damage taken for 2 minutes   
-	Black Potion (Green, Blue, Tar) Summons monster that attacks indiscriminately   
+> [[Red Potion|Red Potion]]   
+> [[Blue Potion|Blue Potion]]   
+> [[Green Potion|Green Potion]]   
 
-#### Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*   
-	Gold Potion (Orange, Purple, Sun Drop) Permanently Increases max health by 20 (Max 5 times)
-	Grey Potion (Orange, Black, Sands of Time) First enemy hit after imbibement is slowed by 50% for 1 minute   
-	Bomb (Black, Purple, Volcanic Ash) Allows for destruction of houses (otherwise indestructible)   
+Intermediate: *require three ingredients (2 basic potions + a catalyst)*   
+
+> [[Orange Potion|Orange Potion]]   
+> [[Purple Potion|Purple Potion]]   
+> [[Black Potion|Black Potion]] 
+
+Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*   
+
+> [[Gold Potion|Gold Potion]]   
+> [[Grey Potion|Grey Potion]]   
+> [[Bomb!|Bomb!]]   
 
 ## Interactions
 You can interact with the NPCs to raise favorability. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability increases the responsiveness of the NPC in your interaction.   
