@@ -24,17 +24,17 @@ Advanced: requires three ingredients (2 intermediate potions + a catalyst)
 	Grey Potion (Orange, Black, Sands of Time) First enemy hit after imbibement is slowed by 50% for 1 minute   
 	Bomb (Black, Purple, Volcanic Ash) Allows for destruction of houses (otherwise indestructible)   
 
+## Interactions
+You can interact with the NPCs to raise favorability. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability increases the responsiveness of the NPC in your interaction.   
+### Other interactions:
+* **Fighting**: When you initiate a fight with an NPC, favorability from that species decreases.
+* **Selling**: Species with higher favorability will be more inclined to buy from your shop (given fair-ish price -- which can be gold or items). Selling potions at a very low price will slightly increase favorability
+
 ## Trading
 Some resources to craft potions are not available to the player. Various species have access to different resources and the player must obtain these resources through trading. 
-
-## Interactions
-You can interact with the NPCs to raise favorability. Interactions include chat and trading/gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability increases the responsiveness of the NPC in your interaction.
-Fighting: When you initiate a fight with an NPC, favorability from that species decreases.
-Selling: Species with higher favorability will be more inclined to buy from your shop (given fair-ish price). Selling potions at a very low price will slightly increase favorability
 
 ## Affiliations
 Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain benefits to a player (i.e. stat boost, access to locked areas/materials, new actions). 
 
 ## Leaderboard/How to win
 Your goal is to make your affiliation wealthy through gold, resources, and houses. There will be a leaderboard to keep track of the total amount of gold/resources an affiliation has to encourage you to play the game.
-- Less priority: individual player leaderboard 
