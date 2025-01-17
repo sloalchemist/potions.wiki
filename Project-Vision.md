@@ -8,7 +8,7 @@ Inventory should be 5 slots, unstackable (currently, our item system could not c
 ## Potion Recipes
 3 tiers of potions:
 
-#### Beginner: *require one ingredient*   
+Beginner: *require one ingredient*   
 	[[Red Potion|Red Potion]]   
 	[[Blue Potion|Blue Potion]]   
 	[[Green Potion|Green Potion]]   
