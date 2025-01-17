@@ -1,5 +1,7 @@
 # Potions the Game
 
+#[[How to use the Wiki|Using Wiki]]
+
 ## Introduction
 
 **Potions the Game** is:
