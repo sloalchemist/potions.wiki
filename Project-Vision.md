@@ -9,7 +9,7 @@ Inventory should be 5 slots, unstackable (currently, our item system could not c
 3 tiers of potions:
 
 Beginner: *require one ingredient*   
-	[[Red Potion|Red Potion]] 
+	[[Red Potion|Red Potion]]   
 	Blue Potion (Slime Blob) 50% speed boost for 5 min   
 	Green Potion (Bones) Grants damage over time to attacks for 3 min   
 
