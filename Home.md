@@ -1,6 +1,6 @@
 # Potions the Game
 
-#[[How to use the Wiki|Using Wiki]]
+# [[How to use the Wiki|Using Wiki]]
 
 ## Introduction
 
