@@ -8,11 +8,10 @@ Inventory should be 5 slots, unstackable (currently, our item system could not c
 ## Potion Recipes
 3 tiers of potions:
 
-Beginner: *require one ingredient*   
-	[[Red Potion|Red Potion]]   
-	[[Blue Potion|Blue Potion]]   
-	Green Potion (Bones) Grants damage over time to attacks for 3 min   
-
+#### Beginner: *require one ingredient*   
+	-[[Red Potion|Red Potion]]   
+	-[[Blue Potion|Blue Potion]]   
+	-[[Green Potion|Green Potion]]   
 
 Intermediate: *require three ingredients (2 basic potions + a catalyst)*   
 	Orange Potion (Red, Green, Sunflower) Increase damage dealt for 2 min   
