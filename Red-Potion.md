@@ -1,4 +1,3 @@
-# Red Potion
 *Flavor Text*
 
 ## Recipe
