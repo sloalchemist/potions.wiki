@@ -1,4 +1,3 @@
-# Purple Potion
 *Flavor Text*
 
 ## Recipe
