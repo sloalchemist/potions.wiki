@@ -8,18 +8,18 @@ Inventory should be 5 slots, unstackable (currently, our item system could not c
 ## Potion Recipes
 3 tiers of potions:
 
-Beginner: require one ingredient   
-	[[Red Potion|Red Potion]] (Heart Beet) Heals 50Hp   
+Beginner: *require one ingredient*   
+	[[Red Potion|Red Potion]] 
 	Blue Potion (Slime Blob) 50% speed boost for 5 min   
 	Green Potion (Bones) Grants damage over time to attacks for 3 min   
 
 
-Intermediate: require three ingredients (2 basic potions + a catalyst)   
+Intermediate: *require three ingredients (2 basic potions + a catalyst)*   
 	Orange Potion (Red, Green, Sunflower) Increase damage dealt for 2 min   
 	Purple Potion (Red, Blue, Lightning Bloom) Decreases damage taken for 2 minutes   
 	Black Potion (Green, Blue, Tar) Summons monster that attacks indiscriminately   
 
-Advanced: requires three ingredients (2 intermediate potions + a catalyst)   
+Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*   
 	Gold Potion (Orange, Purple, Sun Drop) Permanently Increases max health by 20 (Max 5 times)
 	Grey Potion (Orange, Black, Sands of Time) First enemy hit after imbibement is slowed by 50% for 1 minute   
 	Bomb (Black, Purple, Volcanic Ash) Allows for destruction of houses (otherwise indestructible)   
