@@ -1,4 +1,3 @@
-# Green Potion
 *Flavor Text*
 
 ## Recipe
