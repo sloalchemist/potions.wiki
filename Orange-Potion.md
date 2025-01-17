@@ -1,4 +1,3 @@
-# Orange Potion
 *Flavor Text*
 
 ## Recipe
