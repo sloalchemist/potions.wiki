@@ -1,3 +1,4 @@
+## Overview
 Alchemists can create 2 types of market stands:
 1. Potion Stand
 2. Trading Stand
