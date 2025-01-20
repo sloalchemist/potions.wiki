@@ -1,6 +1,6 @@
 # Project Vision
-## TLDR
-Build up likability with the different species based on your interactions with them. Whichever one you have the most likability with, team up with them to fight the others for territory/resources and be the team w the most resources.
+## TL;DR
+Build up likability with the different species based on your interactions with them. Whichever one you have the most likability with, team up with them to fight the others for territory/resources and be the team with the most resources.
 
 ## Profile: Inventory/Stats/Effects
 Inventory should be 5 slots, unstackable (currently, our item system could not contain stackable items). Stats should include all relevant information on your character (health, speed, damage, defense, etc) + any potion/status effects that you may be under. 
