@@ -33,7 +33,7 @@ You can interact with the NPCs to raise favorability. Direct interactions includ
 * [[Market Stand (selling & trading)|Market Stand (selling & trading)]] 
 
 ## Affiliations
-Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain benefits to a player (i.e. stat boost, access to locked areas/materials, new actions). 
+Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player (i.e. stat boost, access to locked areas/materials, new actions). 
 
 ## Leaderboard/How to win
 Your goal is to make your affiliation wealthy through gold, resources, and houses. There will be a leaderboard to keep track of the total amount of gold/resources an affiliation has to encourage you to play the game.
