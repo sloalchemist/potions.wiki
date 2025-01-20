@@ -29,7 +29,7 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 ## Interactions
 You can interact with the NPCs to raise favorability. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability increases the responsiveness of the NPC in your interaction.   
 ### Other interactions:
-* **Fighting**: When you initiate a fight with an NPC, favorability from that species decreases.
+* [[Fighting|Fight Mechanics]]: When you initiate a fight with an NPC, favorability from that species decreases.
 * [[Market Stand (selling & trading)|Market Stand (selling & trading)]] 
 
 ## Affiliations
