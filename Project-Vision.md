@@ -27,7 +27,7 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 > [[Bomb!|Bomb!]]   
 
 ## Interactions
-You can interact with the NPCs to raise [[**favorability**|Favorability Mechanics]]. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction.   
+You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]]**. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction.   
 ### Other interactions:
 * [[Fighting|Fight Mechanics]]
 * [[Market Stand (selling & trading)|Market Stand (selling & trading)]] 
