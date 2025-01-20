@@ -15,3 +15,6 @@ IN PROGRESS/TO BE DETERMINED
 
 ## Alchemists
 * This is like a starter role, but you will always have alchemist abilities
+
+
+NOTE: Some resources/materials may only be collected by certain affiliations (i.e. a type of resource is only found in villages)
