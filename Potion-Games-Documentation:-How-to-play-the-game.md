@@ -32,6 +32,10 @@ The items tab displays any actions that players can do depending on their surrou
 
 The chat tab displays options for players to converse with any nearby villagers. Players will be able talk and respond with up to 3 prompts in their conversation. Conversing with villagers may reveal insights about the villagers and the lore of this game.
 
+### Mix 
+
+TBD
+
 ## Map
 
 The setting of Potions the Game is a fantasy, outer space island, comprising of trees, bushes and ponds. The main features of the island comprise of:
