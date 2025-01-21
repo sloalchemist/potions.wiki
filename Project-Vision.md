@@ -26,11 +26,12 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 > [[Grey Potion|Grey Potion]]   
 > [[Bomb!|Bomb!]]   
 
+**How can you get the materials? **Exploration and [[Market Stand (selling & trading)|Market Stand (selling & trading)]].
+
 ## Interactions
 You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]]**. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction.   
 ### Other interactions:
-* [[Fighting|Fight Mechanics]]
-* [[Market Stand (selling & trading)|Market Stand (selling & trading)]] 
+* [[Fighting|Fight Mechanics]] (decrease favorability)
 
 ## Affiliations
 Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player (i.e. stat boost, access to locked areas/materials, new actions). 
