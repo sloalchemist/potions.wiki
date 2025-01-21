@@ -26,7 +26,7 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 > [[Grey Potion|Grey Potion]]   
 > [[Bomb!|Bomb!]]   
 
-**How can you get the materials? **Exploration and [[Market Stand (selling & trading)|Market Stand (selling & trading)]].
+**How can you get the materials?** Exploration and [[Market Stand (selling & trading)|Market Stand (selling & trading)]].
 
 ## Interactions
 You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]]**. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction.   
