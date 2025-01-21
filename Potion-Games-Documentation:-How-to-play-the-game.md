@@ -34,7 +34,7 @@ The chat tab displays options for players to converse with any nearby villagers.
 
 ### Mix 
 
-TBD
+*TBD*
 
 ## Map
 
