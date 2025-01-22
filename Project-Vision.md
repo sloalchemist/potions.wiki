@@ -28,13 +28,18 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 
 **How can you get the materials?** Exploration and [[Market Stand (selling & trading)|Market Stand (selling & trading)]].
 
+## Worlds
+You can travel to different worlds through the portal located in each of the worlds. Although all worlds share some common resources (ex. blueberry), there are also specialized resources for each type of world. The various worlds that we will have can currently be classified as Oozon (hometown of the Blobs), Valoron (hometown of the Fighters), and Cottoria (hometown of the Villagers).
+
+Alchemists will only be able to collect common resources and will have to trade for other resources until they become affiliated.
+
 ## Interactions
 You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]]**. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction.   
 ### Other interactions:
 * [[Fighting|Fight Mechanics]] (decrease favorability)
 
 ## Affiliations
-Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player (i.e. stat boost, access to locked areas/materials, new actions). 
+Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player (i.e. stat boost, access to locked areas/materials, new actions). You will also be able to collect specialized resources from your affiliation's hometown (i.e. Oozon, Valoron, and Cottoria). You will also be able to build (multiple) houses within your affiliation's hometown.
 
 ## Leaderboard/How to win
-Your goal is to make your affiliation wealthy through gold, resources, and houses. There will be a leaderboard to keep track of the total amount of gold/resources an affiliation has to encourage you to play the game.
+Your goal is to make your affiliation wealthy through gold and houses. There will be a leaderboard to keep track of the total amount of gold and houses an affiliation has to encourage you to play the game.
