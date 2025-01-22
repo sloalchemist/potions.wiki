@@ -29,7 +29,7 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*
 **How can you get the materials?** Exploration and [[Market Stand (selling & trading)|Market Stand (selling & trading)]].
 
 ## Worlds
-You can travel to different worlds through the portal located in each of the worlds. Although all worlds share some common resources (ex. blueberry), there are also specialized resources for each type of world. The various worlds that we will have can currently be classified as Oozon (hometown of the Blobs), Valoron (hometown of the Fighters), and Cottoria (hometown of the Villagers), all of which have different terrain.
+You can travel to different [[worlds|Worlds]] through the portal located in each of the worlds. Although all worlds share some common resources (ex. blueberry), there are also specialized resources for each type of world. The various worlds that we will have can currently be classified as Oozon (hometown of the Blobs), Valoron (hometown of the Fighters), and Cottoria (hometown of the Villagers), all of which have different terrain.
 
 Alchemists will only be able to collect common resources and will have to trade for other resources until they become affiliated.
 
