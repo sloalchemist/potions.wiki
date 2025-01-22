@@ -1,4 +1,5 @@
 IN PROGRESS/TO BE DETERMINED
+Once you are affiliated with a certain species, you will be able to collect the specialized resources from your affiliation's hometown (i.e. Oozon, Valoron, and Cottoria). You will also be able to build (multiple) houses within your affiliation's hometown (which makes your affiliation stronger/higher on the leaderboard).
 
 ## Villagers
 * Villagers have more land -> you can get a house if you are affiliated w villagers/access their land
