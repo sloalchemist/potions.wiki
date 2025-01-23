@@ -8,8 +8,7 @@ NOTE: All players initially start with neutral favorability.
 
 It is turn-based (like a conversation).    
 Your attack is based on your attack stat + luck (rng) + potion effects   
-The opponent’s attack is based on   
-* If they are an NPC, their satiation level and species type
+The opponent’s attack is based on their satiation level and species type (if NPC).
 
 NPC/Player respawn - when NPC health reaches 0, they drop their items and respawn from the central portal.
 When players lose the fight (your health drops to 0) you drop any items you are carrying. You drop half of your gold and you respawn at the portal.
