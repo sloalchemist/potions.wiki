@@ -37,7 +37,7 @@ Alchemists will only be able to collect common resources and will have to trade 
 You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]]**. Direct interactions include chat and gifting, which based on the NPC’s response can give you a varying amount of favorability for the NPC’s species. Having a higher favorability with a species increases the responsiveness of the NPCs (of that species) in your interaction. [[Fighting|Fight Mechanics]] a NPC will decrease favorability for the NPC's species.
 
 ## Affiliations
-Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player that can help you collect more unique resources faster.
+Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player that can help your team climb the leaderboard.
 
 ## Leaderboard/How to win
 Your goal is to make your affiliation wealthy through gold and houses. There will be a leaderboard to keep track of the total amount of gold and houses an affiliation has to encourage you to play the game.
