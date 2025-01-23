@@ -40,4 +40,4 @@ You can interact with the NPCs to raise **[[favorability|Favorability Mechanics]
 Every player is initially affiliated with the Alchemist’s Guild. Once you hit a certain amount of favorability (i.e. 50 pts) with a species, you can choose to be affiliated with a different species (villager/blob/fighter). Affiliating with a species gives certain [[benefits|Affiliation Benefits]] to a player that can help your team climb the leaderboard.
 
 ## Leaderboard/How to win
-Your goal is to make your affiliation wealthy through gold and houses (see [[Affiliation Benefits|Affiliation Benefits]]). There will be a leaderboard to keep track of the total amount of gold and houses an affiliation has to encourage you to play the game.
+Your goal is to make your affiliation wealthy through gold and resources. There will be a leaderboard to keep track of the total amount of gold and Storage Units (see [[Affiliation Benefits|Affiliation Benefits]]) an affiliation has to encourage you to play the game.
