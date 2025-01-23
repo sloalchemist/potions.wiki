@@ -1,6 +1,6 @@
 # Project Vision
 ## TL;DR
-Build up likability with the different species based on your interactions with them. Whichever one you have the most likability with, team up with them to beat the others in the fight for gold and resources and be the richest team.
+Build up likability with the different species based on your interactions with them. Whichever one you have the most likability with, team up with them to beat the others in the fight for gold and resources and be the winning team.
 
 ## Profile: Inventory/Stats/Effects
 Inventory should be 5 slots, unstackable (currently, our item system could not contain stackable items). Stats should include all relevant information on your character (health, speed, damage, defense, etc) + any potion/status effects that you may be under. 
