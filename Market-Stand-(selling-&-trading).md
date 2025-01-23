@@ -1,10 +1,14 @@
 ## Overview
-Alchemists can create 2 types of market stands:
-1. Potion Stand
-2. Trading Stand
+Alchemists (players) can create a market stand to sell or trade items. Stand owners can utilize the interface in 2 ways:   
+1. Owners can place an item they want to sell and set a price (e.g. blue potion for 5 gold).   
+2. Owners can place an item or gold into the stand and request a certain resource (e.g offer Blueberry for Heartbeet or 3 gold for Heartbeet).   
 
-## Potion Stand
-Alchemists can set a price for the potion they want to sell. Species with higher favorability will be more inclined to buy from your potion shop, given that the price is fair. Selling potions at a very low price will slightly increase favorability with the species. Selling potions at a high price can decrease favorability and/or species will avoid buying your potions.
+## Interactions
+- Both Alchemists and NPCs can interact with market stands.
+- Species with higher favorability will be more inclined to buy/trade with you (given the right price).
+- Pricing can also affect the likelihood a NPC will buy/trade with you.
+- Other players can craft a Bomb! to destroy your stand.
 
-## Trading Stand
-When an alchemist makes a trading stand they are requesting X resource in exchange for another resource or gold (i.e requesting Bones in exchange for Heartbeet). Depending on what you offer in exchange for a resource, species can be more/less inclined to trade with you. Your favorability with certain species can also affect the likelihood of a successful trade.
+## Restrictions
+- Each player can only have one market stand at a time.   
+- Before leaving a world, you must pack up your market stand if you want to keep its contents. Otherwise, it will be destroyed and you will get nothing.   
