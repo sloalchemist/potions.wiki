@@ -7,7 +7,7 @@ Alchemists (players) can create a market stand to sell or trade items. Stand own
 - Both Alchemists and NPCs can interact with market stands.
 - Species with higher favorability will be more inclined to buy/trade with you (given the right price).
 - Pricing can also affect the likelihood a NPC will buy/trade with you.
-- Other players can craft a Bomb! to destroy your stand.
+- Other players can craft a [[Bomb!|Bomb!]] to destroy your stand.
 
 ## Restrictions
 - Each player can only have one market stand at a time.   
