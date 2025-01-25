@@ -1,0 +1,62 @@
+
+
+# General Guidelines
+1. Each sloalchemist **may not assign themselves more than two issues at a time**. You may only assign your self to an issue you are currently working on or an issue you plan to do the following sprint This means you are not allowed to claim an issue for a sprint more than a week away. This helps our whole team make progress towards our final product vision.
+2. An issue is only claimed by a certain team if they are assigned to the issue. I advise that you assign yourself to an issue before coding, otherwise another team may claim the issue. Putting your name in the title does not constitute proper claim to the issue.
+ 
+2. Each issue must follow the rules created below regarding title, labels, and description.
+3. 
+4. Each sloalchemist may not assign themselves more than two issues at a time.
+
+# Titles
+- Each title should be short and descriptive
+- Do not include the type of issue in the title name. This creates visual clutter and is redundant since labels classify the issues.
+- Do not include your or your partners' names anywhere in the title.
+- Issue titles must be capitalized the same way one would capitalize the title of an essay.
+
+# Generic Labels
+There are various labels one can use when creating an issue:
+
+<img width="88" alt="image" src="https://github.com/user-attachments/assets/d2b06264-2618-4454-a927-18e1501c0cf8" />
+
+The feature label should only be used on issues that add a new feature to the game. Keep in mind that Angela Chen is in charge of the product vision, so all new features must be approved by her first. If you assign your issue this label, it must be accompanied by one of the   feature labels listed below.
+
+<img width="88" alt="image" src="https://github.com/user-attachments/assets/be346c6a-e219-476c-9fbe-8afb74f7975a" />
+
+The bug label should only be used on issues that aim to fix any feature of the game that is not working the way it should.
+
+<img width="140" alt="image" src="https://github.com/user-attachments/assets/38fd5c89-69c0-4154-98e3-317c63da0bb9" />
+
+The documentation label should only be used on issues that focus on documenting general procedures, creating system diagrams, and any other task that produces guidelines for creating consistency within the codebase.
+
+
+## Feature Labels
+Each new feature falls under one of the categories listed below. 
+When assigning your issue the feature label, it must be accompanied by one of these labels.
+
+<img width="88" alt="image" src="https://github.com/user-attachments/assets/21177b6b-3043-4817-80b8-e97259b3e52f" />
+
+Assign your issue the player label if your feature directly affects the player such as the player profile, player inventory, or the players affiliations.
+
+<img width="105" alt="image" src="https://github.com/user-attachments/assets/b23fbe41-cece-4395-82b7-019c68cdc59f" />
+
+Assign your feature issue the favorability label if your feature directly affects the player's interactions with mobs.
+
+<img width="70" alt="image" src="https://github.com/user-attachments/assets/faaff095-f873-4279-81dd-4f0cc3e344b2" />
+
+Assign your feature issue the world label if it directly affects any aspect of the world, such as the portal system, terrain, etc.
+
+<img width="88" alt="image" src="https://github.com/user-attachments/assets/651cb929-e2a9-4fa2-bef2-7022337b3a07" />
+
+<img width="70" alt="image" src="https://github.com/user-attachments/assets/24e9afab-9057-4e4a-8549-6693398c8a5c" />
+
+
+
+
+
+# Descriptions
+
+
+
+
+
