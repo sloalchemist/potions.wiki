@@ -56,7 +56,7 @@ Replace `<container_id>` with the ID provided when running `docker ps`.
 docker run -it --entrypoint /bin/sh <image_name>
 ```
 
-## 6. Development Workflow (For Potion Game)
+## 5. Development Workflow (For Potion Game)
 
 1. Navigate to the `auth-server` package:
    ```bash
@@ -79,7 +79,7 @@ docker run -it --entrypoint /bin/sh <image_name>
    pnpm start
    ```
 
-## 5. Common Problems / Questions
+## 6. Common Problems / Questions
 
 ### Potion Game Not Loading
 Make sure Supabase is not paused.
