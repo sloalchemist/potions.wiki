@@ -73,7 +73,7 @@ docker run -it --entrypoint /bin/sh <image_name>
    ```bash
    cd /path/to/root-directory
    ```
-5. Build the Docker image:
+5. Ensure Docker Desktop is open and running. Build the Docker image:
    ```bash
    docker build -t potion-game .
    ```
@@ -90,6 +90,9 @@ docker run -it --entrypoint /bin/sh <image_name>
 
 ### Potion Game Not Loading
 Make sure Supabase is not paused.
+
+### Errors running Docker commands
+If the error message states the docker daemon is not running, verify Docker Desktop is open and running.
 
 ### Does This Process Replace the Server Running on My Local Machine?
 No, it does not! You can either run the server on your local machine or run it through a Docker container. But you can have peace of mind that your code will work in the production environment.
