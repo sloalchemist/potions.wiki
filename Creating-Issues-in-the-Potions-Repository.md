@@ -3,10 +3,8 @@
 # General Guidelines
 1. Each sloalchemist **may not assign themselves more than two issues at a time**. You may only assign your self to an issue you are currently working on or an issue you plan to do the following sprint This means you are not allowed to claim an issue for a sprint more than a week away. This helps our whole team make progress towards our final product vision.
 2. An issue is only claimed by a certain team if they are assigned to the issue. I advise that you assign yourself to an issue before coding, otherwise another team may claim the issue. Putting your name in the title does not constitute proper claim to the issue.
- 
-2. Each issue must follow the rules created below regarding title, labels, and description.
-3. 
-4. Each sloalchemist may not assign themselves more than two issues at a time.
+3. Each issue must follow the rules outlined below regarding title, labels, and description.
+4. Delete any issues that are no longer relevant.
 
 # Titles
 - Each title should be short and descriptive
@@ -48,13 +46,34 @@ Assign your feature issue the world label if it directly affects any aspect of t
 
 <img width="88" alt="image" src="https://github.com/user-attachments/assets/651cb929-e2a9-4fa2-bef2-7022337b3a07" />
 
+Assign your feature issue the potions label if it directly affects any aspect of a potion, such as creating a new potion, potion recipes, etc.
+
 <img width="70" alt="image" src="https://github.com/user-attachments/assets/24e9afab-9057-4e4a-8549-6693398c8a5c" />
 
+Assign your feature issue the fight label if it directly affects any aspect of fighting.
+
+## Urgency Labels
+
+Provided below are a list of urgency labels that Angela Chen will use to define how important a feature is. We will prioritize urgent features and wait to complete minor features.
+
+<img width="80" alt="image" src="https://github.com/user-attachments/assets/1112490d-e883-4bac-94ee-2dcfa4ca5368" />
 
 
+<img width="90" alt="image" src="https://github.com/user-attachments/assets/6c1130be-e660-4976-9bdb-96a47bd99faf" />
+
+
+<img width="88" alt="image" src="https://github.com/user-attachments/assets/90479c23-97f4-4391-ae57-880c8e091e85" />
+
+
+<img width="70" alt="image" src="https://github.com/user-attachments/assets/b15f0051-df2f-4f82-9b21-c14c49eb449e" />
 
 
 # Descriptions
+
+Every issue needs a detailed description that includes a list of deliverables. Anyone should be able to understand the task at hand after reading the issue description.
+
+# Example
+
 
 
 
