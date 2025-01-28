@@ -70,7 +70,7 @@ Provided below are a list of urgency labels that Angela Chen will use to define 
 
 # Descriptions
 
-Every issue needs a detailed description that includes a list of deliverables. Anyone should be able to understand the task at hand after reading the issue description.
+Every issue needs a detailed description that at minimum includes the goal of the task and a list of deliverables. Any bug related issues should throughly explain how the bug was found. Anyone should be able to understand the task at hand after reading the issue description.
 
 # Example
 
