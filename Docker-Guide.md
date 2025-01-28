@@ -75,11 +75,11 @@ docker run -it --entrypoint /bin/sh <image_name>
    ```
 5. Ensure Docker Desktop is open and running. Build the Docker image:
    ```bash
-   docker build -t potion-game .
+   docker build -t potion-server .
    ```
 6. Run the Docker container:
    ```bash
-   docker run potion-game
+   docker run potion-server
    ```
 7. Navigate to the `client` package:
    ```bash
