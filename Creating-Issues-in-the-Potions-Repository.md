@@ -74,6 +74,7 @@ Every issue needs a detailed description that at minimum includes the goal of th
 
 # Example
 
+<img width="1056" alt="image" src="https://github.com/user-attachments/assets/d359973e-b70e-402e-a2c5-cd15219516a7" />
 
 
 
