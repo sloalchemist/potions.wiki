@@ -1,7 +1,7 @@
 
 
 # General Guidelines
-1. Each sloalchemist **may not assign themselves more than two issues at a time**. You may only assign your self to an issue you are currently working on or an issue you plan to do the following sprint This means you are not allowed to claim an issue for a sprint more than a week away. This helps our whole team make progress towards our final product vision.
+1. Each sloalchemist **may not assign themselves more than two issues at a time**. You may only assign yourself to an issue you are currently working on or an issue you plan to do the following sprint This means you are not allowed to claim an issue for a sprint more than a week away. This helps our whole team make progress towards our final product vision.
 2. An issue is only claimed by a certain team if they are assigned to the issue. I advise that you assign yourself to an issue before coding, otherwise another team may claim the issue. Putting your name in the title does not constitute proper claim to the issue.
 3. Each issue must follow the rules outlined below regarding title, labels, and description.
 4. Delete any issues that are no longer relevant.
@@ -34,7 +34,9 @@ It is the programmer's job to move their issue as they make progress. Keeping tr
 # Sub-Issues
 Sometimes an issue needs to be broken up across multiple sprints. Creating sub-issues is allowed an encouraged for accomplishing bigger goals. Keep in mind that multiple different groups can be working on sub-issues for the same main issue. It is the job of the developer to coordinate with the other groups working on those sub-issues to ensure there is consistency within the code and features.
 
-# Generic Labels
+# Labels
+
+## Generic Labels
 There are various labels one can use when creating an issue:
 
 <img width="130" alt="image" src="https://github.com/user-attachments/assets/7366d958-c9ec-4ca3-925a-306f251b072a" />
@@ -97,6 +99,21 @@ Provided below are a list of urgency labels that Angela Chen will use to define 
 
 <img width="70" alt="image" src="https://github.com/user-attachments/assets/b15f0051-df2f-4f82-9b21-c14c49eb449e" />
 
+## Miscellaneous Labels
+
+In addition to all the labels described above, you are free to use any of the miscellaneous labels listed below:
+
+<img width="100" alt="image" src="https://github.com/user-attachments/assets/4169eb0d-a652-43b6-8d36-1323248f8ca0" />
+
+Assign an issue a duplicate label if there are two issues that are addressing the same work. If a duplicate label is assigned it is the job of the developers working on these issues to determine next steps forward.
+
+<img width="120" alt="image" src="https://github.com/user-attachments/assets/6ec992c6-7219-4144-beb8-281ddf111b09" />
+
+The enhancement label should only be used on issues if the issue is updating or improving on a currently implemented feature. Keep in mind this is not for new features.
+
+<img width="120" alt="image" src="https://github.com/user-attachments/assets/900fef69-8cc8-4afb-9831-b8337c8da856" />
+
+The help wanted label should only be used on issues that you and your other group members would like more help to complete.
 
 # Descriptions
 
@@ -105,6 +122,8 @@ Every issue needs a detailed description that at minimum includes the goal of th
 # Examples
 
 <img width="1081" alt="image" src="https://github.com/user-attachments/assets/a0270240-151f-40be-b69f-c0059a2fbebd" />
+
+<img width="1067" alt="image" src="https://github.com/user-attachments/assets/2724e083-cd15-4541-a8e9-eb8f9297e445" />
 
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/d359973e-b70e-402e-a2c5-cd15219516a7" />
 
