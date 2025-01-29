@@ -12,6 +12,25 @@
 - Do not include your or your partners' names anywhere in the title.
 - Issue titles must be capitalized the same way one would capitalize the title of an essay.
 
+# Projects
+Each issue must belong to a particular project. 
+
+The list of projects includes:
+- **Features**: This project includes all the issues with the feature label
+- **Bugs**: This project includes all the issues with the bug label
+- **DevOps**: This project includes all the issues with the DevOps label
+- **Documentation**: This project includes all the issues with the Documentation label.
+
+It is the programmer's job to move their issue as they make progress. Keeping track of everyone's progress through these projects makes communication easier between developers and helps everyone stay on the same page.
+
+- When an issue has not been started and is not assigned, it should be in the **"No Status"** column
+- When an issue is assigned but has not been started, it should be in the **"To Do"** column
+- When an issue is assigned and has been started, it should be in the **"In Progress"** column
+- When an issue has a pull request and is waiting for Dylan's review, it should be in the **"In Review"** column
+- When the pull request has been merged, it should be in the **"Complete"** column. 
+
+<img width="1497" alt="image" src="https://github.com/user-attachments/assets/cb4607b1-9b2f-4025-926d-d713d5a14e9b" />
+
 # Generic Labels
 There are various labels one can use when creating an issue:
 
@@ -72,7 +91,9 @@ Provided below are a list of urgency labels that Angela Chen will use to define 
 
 Every issue needs a detailed description that at minimum includes the goal of the task and a list of deliverables. Any bug related issues should throughly explain how the bug was found. Anyone should be able to understand the task at hand after reading the issue description.
 
-# Example
+# Examples
+
+<img width="1081" alt="image" src="https://github.com/user-attachments/assets/a0270240-151f-40be-b69f-c0059a2fbebd" />
 
 <img width="1056" alt="image" src="https://github.com/user-attachments/assets/d359973e-b70e-402e-a2c5-cd15219516a7" />
 
