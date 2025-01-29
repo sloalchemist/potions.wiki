@@ -31,10 +31,13 @@ It is the programmer's job to move their issue as they make progress. Keeping tr
 
 <img width="1497" alt="image" src="https://github.com/user-attachments/assets/cb4607b1-9b2f-4025-926d-d713d5a14e9b" />
 
+# Sub-Issues
+Sometimes an issue needs to be broken up across multiple sprints. Creating sub-issues is allowed an encouraged for accomplishing bigger goals. Keep in mind that multiple different groups can be working on sub-issues for the same main issue. It is the job of the developer to coordinate with the other groups working on those sub-issues to ensure there is consistency within the code and features.
+
 # Generic Labels
 There are various labels one can use when creating an issue:
 
-<img width="88" alt="image" src="https://github.com/user-attachments/assets/d2b06264-2618-4454-a927-18e1501c0cf8" />
+<img width="130" alt="image" src="https://github.com/user-attachments/assets/7366d958-c9ec-4ca3-925a-306f251b072a" />
 
 The feature label should only be used on issues that add a new feature to the game. Keep in mind that Angela Chen is in charge of the product vision, so all new features must be approved by her first. If you assign your issue this label, it must be accompanied by one of the   feature labels listed below.
 
@@ -42,12 +45,20 @@ The feature label should only be used on issues that add a new feature to the ga
 
 The bug label should only be used on issues that aim to fix any feature of the game that is not working the way it should.
 
-<img width="140" alt="image" src="https://github.com/user-attachments/assets/38fd5c89-69c0-4154-98e3-317c63da0bb9" />
+<img width="130" alt="image" src="https://github.com/user-attachments/assets/38fd5c89-69c0-4154-98e3-317c63da0bb9" />
 
 The documentation label should only be used on issues that focus on documenting general procedures, creating system diagrams, and any other task that produces guidelines for creating consistency within the codebase.
 
+<img width="80" alt="image" src="https://github.com/user-attachments/assets/233b5c86-4b87-4ede-b944-15e56a7981b8" />
 
-## Feature Labels
+The devops label should only be used on issues that focus on creating a feature that will benefit other developers. These do not include in-game features. The in-game feature label and devops label should not be used together.
+
+<img width="60" alt="image" src="https://github.com/user-attachments/assets/6005834d-9f4a-4662-b6c0-47188e7e8f5b" />
+
+The epic label should only be used for an issue that has sub-issues.
+
+
+## In-Game Feature Labels
 Each new feature falls under one of the categories listed below. 
 When assigning your issue the feature label, it must be accompanied by one of these labels.
 
