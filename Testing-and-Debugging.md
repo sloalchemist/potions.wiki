@@ -2,7 +2,7 @@
 
 1. Follow setup here: 
 
-[Installation and Running | https://github.com/sloalchemist/potions/wiki/Installation-and-Running]
+[Installation and Running](https://github.com/sloalchemist/potions/wiki/Installation-and-Running)
 
 2. Install Required Extensions
 
@@ -17,7 +17,7 @@ For an improved experience, consider installing these VS Code extensions:
 
 ### Testing Template
 
-You can use this [Testing Template](https://github.com/sloalchemist/potions/blob/main/packages/server/test/mobs/mob.test.ts) as a good starting point to making a clean test file with good organization and setup. 
+You can use these [Testing Templates](https://github.com/sloalchemist/potions/blob/main/packages/server/test/template) as a good starting point to making a clean test file with good organization and setup for mobs and items
 
 # Testing / Coverage Tips
 
