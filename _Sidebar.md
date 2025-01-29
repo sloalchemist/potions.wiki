@@ -5,5 +5,5 @@
 [[Contribution|Contribution Standards]]   
 [[Owners|Owners]]    
 [[Dev Tools|Developer Tools]]   
+[[Testing|Testing and Debugging]]   
 [[Creating Issues|Creating Issues in the Potions Repository]]
-[[Testing|Testing and Debugging]]
