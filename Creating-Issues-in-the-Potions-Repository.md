@@ -26,10 +26,10 @@ It is the programmer's job to move their issue as they make progress. Keeping tr
 - When an issue has not been started and is not assigned, it should be in the **"No Status"** column
 - When an issue is assigned but has not been started, it should be in the **"To Do"** column
 - When an issue is assigned and has been started, it should be in the **"In Progress"** column
-- When an issue has a pull request and is waiting for Dylan's review, it should be in the **"In Review"** column
+- When an issue has a pull request and is waiting for Dylan's review, it should be in the **"Pull Request"** column
 - When the pull request has been merged, it should be in the **"Complete"** column. 
 
-<img width="1497" alt="image" src="https://github.com/user-attachments/assets/cb4607b1-9b2f-4025-926d-d713d5a14e9b" />
+<img width="1442" alt="image" src="https://github.com/user-attachments/assets/37c941dc-3402-4fc7-aedf-0d0d638f8c7e" />
 
 # Sub-Issues
 Sometimes an issue needs to be broken up across multiple sprints. Creating sub-issues is allowed an encouraged for accomplishing bigger goals. Keep in mind that multiple different groups can be working on sub-issues for the same main issue. It is the job of the developer to coordinate with the other groups working on those sub-issues to ensure there is consistency within the code and features.
