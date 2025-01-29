@@ -37,12 +37,9 @@ Total              |   85.00 |    80.00 |   83.33 |   85.00 |
 ---------------------|---------|----------|---------|---------|-------------------
 
 
-Below is an example of the server output on`pnpm run test`. You can see the test coverage report included.
+Below is an example of the converse output on`pnpm run test`. In addition to passing 7/f7 tests, you can also see the test coverage report included.
 <img width="796" alt="Screenshot 2025-01-29 at 11 04 04 AM" src="https://github.com/user-attachments/assets/0e482776-f35d-48ff-9d09-549003af1812" />
 
-
-
-This output suggests  .....
 
 
 ### Server Tests!
