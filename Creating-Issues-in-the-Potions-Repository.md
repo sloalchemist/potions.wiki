@@ -5,6 +5,7 @@
 2. An issue is only claimed by a certain team if they are assigned to the issue. I advise that you assign yourself to an issue before coding, otherwise another team may claim the issue. Putting your name in the title does not constitute proper claim to the issue.
 3. Each issue must follow the rules outlined below regarding title, labels, and description.
 4. Delete any issues that are no longer relevant.
+5. **Remember that each sprint only lasts one week, so if you believe that an issue is going to take you more than one week to complete, split it into sub-issues.** See the sub-issues section below.
 
 # Titles
 - Each title should be short and descriptive
