@@ -5,8 +5,8 @@ _Hometown of the Villagers_
 A earth/grass like terrain that contains ___ [specialized resources] _____.    
 
 # Oozon
-_Hometown of the Blobs_   
-A water like terrain that contains _____ [specialized resources] ______.   
+_Hometown of the Blobs_     
+You have sunken to the forbidden ocean realm of Oozon. You never know what you’ll discover on the bottom of the ocean… from sunken ships to and exploding volcano. There are also many objects to explore that can be used for potions or construction such as pearls, coral, seashells, and seaweed. Make sure to explore Oozon the next time you play potions and portals!
 
 # Valoron
 _Hometown of the Fighters_     
