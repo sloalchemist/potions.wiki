@@ -7,3 +7,4 @@
 [[Dev Tools|Developer Tools]]   
 [[Testing|Testing and Debugging]]   
 [[Creating Issues|Creating Issues in the Potions Repository]]
+[[Patch Notes|Patch Notes]]
