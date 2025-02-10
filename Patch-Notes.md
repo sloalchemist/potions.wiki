@@ -30,7 +30,7 @@
 * Grafana dashboard (to visualize the data)
 * Market stands #269 
 * Refactor UI cauldron so items can show up
-* Add/Edit Potions#225
+* Add/Edit Potions #225
 * Add New Items and Potions #306 
 * Make it so that owners of market stands can take gold out of market stands #258
 * Making items interactable (pick up, build, making potions) #282
