@@ -12,12 +12,12 @@ You have sunken to the forbidden ocean realm of Oozon. You never know what youâ€
 _Hometown of the Fighters_     
 A scorched world of volcanic craglands and molten rivers, is home to the Fighters- who value strength above all, and harvest the rare ores that appear plentiful around them. They are undeterred by the large volcano in the heart of their homeland, and live nearby in obsidian towers. In this area, you'll find obsidian shards, sun flowers, and tar drops
 Item mappings [fire world equivalent - original item]: <br>
-Obsidian shard - Log
-Fire flower - Sunflower
-Red Mushrooms - Heartbeets
-Tar drops - tar
-??? - Sundrops
-??? - Sands of time
-??? - lightning bloom
-??? - Bones
+Obsidian shard - Log <br>
+Fire flower - Sunflower <br>
+Red Mushrooms - Heartbeets <br>
+Tar drops - tar <br>
+??? - Sundrops <br>
+??? - Sands of time <br>
+??? - lightning bloom <br>
+??? - Bones <br>
 ??? - Gun powder
