@@ -20,5 +20,5 @@ Fire flower - Sunflower <br>
 ??? - lightning bloom <br>
 Tar drops - tar <br>
 Lava drop - Sun drops <br>
-??? - Sands of time <br>
-??? - Gun powder
+Ancient stone - Sands of time <br>
+Gun powder - Gun powder
