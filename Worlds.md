@@ -14,11 +14,11 @@ A scorched world of volcanic craglands and molten rivers, is home to the Fighter
 Item mappings [fire world equivalent - original item]: <br>
 Obsidian shard - Log <br>
 Red Mushrooms - Heartbeets <br>
-??? - Slime blob<br>
-??? - Bones <br>
+Molten Goo - Slime blob<br>
+Ember fossils - Bones <br>
 Fire flower - Sunflower <br>
-??? - lightning bloom <br>
+Blazing fire weed - lightning bloom <br>
 Tar drops - tar <br>
 Lava drop - Sun drops <br>
 Ancient stone - Sands of time <br>
-??? - Gun powder
+Volcanic ash - Gun powder
