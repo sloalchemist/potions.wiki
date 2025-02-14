@@ -36,9 +36,9 @@ Link to Edit the Diagram: [Player Join Data Flow Diagram](https://drive.google.c
 An important implementation detail is that if the user is not already in the database, a row will be created for them with `null` `health` and `gold` columns. This is accounted for in the MobFactory class, where the player's mob will be created with default values if `health` and `gold` are undefined from the database.
 
 ## Where to find related code:
-* Steps 2 & 3 - 
-file: `packages/auth-server/src/authController.ts`
-function: `auth-controller` (calls the `load_world` function in Supabase, and publishes data to servers)
+* Steps 2 & 3 -  
+file: `packages/auth-server/src/authController.ts`  
+function: `auth-controller` (calls the `load_world` function in Supabase, and publishes data to servers)  
 * Step 4 -  
 file: `packages/server/src/services/clientCommunication/ablyService.ts`  
 functions: `handleUserJoin` (handling message from auth-server), `setupChannels` (subscribing to player-specific join event)  
