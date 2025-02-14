@@ -19,6 +19,6 @@ Red Mushrooms - Heartbeets <br>
 Fire flower - Sunflower <br>
 ??? - lightning bloom <br>
 Tar drops - tar <br>
-??? - Sun drops <br>
+Lava drop - Sun drops <br>
 ??? - Sands of time <br>
 ??? - Gun powder
