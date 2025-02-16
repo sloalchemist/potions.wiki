@@ -16,7 +16,7 @@ Obsidian shard - Log <br>
 Red Mushrooms - Heartbeets <br>
 Molten Goo - Slime blob<br>
 Ember fossils - Bones <br>
-Fire flower - Sunflower <br>
+Fire petal - Sunflower <br>
 Blazing fire weed - lightning bloom <br>
 Tar drops - tar <br>
 Lava drop - Sun drops <br>
