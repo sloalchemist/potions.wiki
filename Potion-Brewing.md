@@ -1,5 +1,3 @@
-# Potion Brewing
-
 The current state of potion brewing
 
 ## Catalysts and Their Associated Colors
