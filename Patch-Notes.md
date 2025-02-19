@@ -1,4 +1,4 @@
-# 02/05 - 02/12
+# 02/06 - 02/12
 ### Merged
 * Got potions.gg hosted for villager world (deployed!)
 * Implemented WASD keys for movement
