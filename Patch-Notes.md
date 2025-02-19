@@ -1,4 +1,4 @@
-# 02/13 - 02/19
+# 02/14/2025
 ### Merged   
 * Local database table for Grafana dashboard #379
 * Mob aggro/ fighting logic #324
@@ -23,7 +23,7 @@
 * Individual ownership #258
    
    
-# 02/06 - 02/12   
+# 02/07/2025
 ### Merged
 * Got potions.gg hosted for villager world (deployed!)
 * Implemented WASD keys for movement
