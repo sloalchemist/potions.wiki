@@ -1,4 +1,29 @@
-# 02/06 - 02/12
+# 02/13 - 02/19
+### Merged   
+* Local database table for Grafana dashboard #379
+* Mob aggro/ fighting logic #324
+* Add new items into global #308 
+* Automatic test coverage #357
+* Added orange functionality #360
+* Terraform dockerization #332
+* Hosting the worlds 
+* Cauldron refactoring #309
+* UI for switching between worlds #256
+* Refactor community ownership of items #369
+* Moved world assets to separate folders #307
+
+### _Working on for next week_   
+* Improving test coverage #372, 373, 374, 375
+* Creating prometheus endpoints to obtain data for Grafana visualization and working with cloud hosting #318
+* Building the rest of the potions 
+* Keeping items and NPCs within bounds #363, #364
+* Terraform dockerization continued
+* Market stand: Add functionality #378
+* Water world: Volcano #354, Appearance #355
+* Individual ownership #258
+   
+   
+# 02/06 - 02/12   
 ### Merged
 * Got potions.gg hosted for villager world (deployed!)
 * Implemented WASD keys for movement
