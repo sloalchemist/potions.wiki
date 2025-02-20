@@ -3,14 +3,7 @@ IN PROGRESS/TO BE DETERMINED
 # Cottoria
 _Hometown of the Villagers_   
 A earth/grass like terrain that contains abundant natural resources essential for survival and growth. Here you can seek and collect the following Cottorian items: <br>
-Slime blob <br>
-Bones <br>
-Sunflower <br>
-Lightning Bloom <br>
-Tar <br>
-Sun Drop <br>
-Sands of Time <br>
-Gun Powder <br>
+
 
 # Oozon
 _Hometown of the Blobs_     
