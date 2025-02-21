@@ -4,4 +4,4 @@
 [[Green Potion|Green Potion]] + [[Blue Potion|Blue Potion]] + Tar at a Cauldron
 
 ## Effect
-Summons a monster that attacks indiscriminately
+Summon a monster that attacks indiscriminately for 1 minute (i.e. a blob but make sure it is distinguishable from real blobs)
