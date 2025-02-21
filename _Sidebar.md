@@ -4,6 +4,7 @@
 [[Install & Run|Installation and Running]]   
 [[Contribution|Contribution Standards]]   
 [[Owners|Owners]]    
+[[Potion Brewing|Potion Brewing]]    
 [[Dev Tools|Developer Tools]]   
 [[Testing|Testing and Debugging]]   
 [[Creating Issues|Creating Issues in the Potions Repository]]   
