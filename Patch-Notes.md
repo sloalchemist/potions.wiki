@@ -9,7 +9,7 @@
 * World refinement for Water World #355
 * Web app for mixing #348
 
-###_Working on for next week_###
+### _Working on for next week_  
 * Add more potions and refactor previous potions #225
 * Grafana: Expand metrics collecting, bug fixing #318 
 * Sound effects (tentative)
