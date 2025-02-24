@@ -21,6 +21,8 @@
 * Moving from static in client to work with world id #214
 * Adding default effects for potions not in recipe #442
 * Adding specialized resources attributes with affiliations #229
+* Game freezes on death #485
+* World switching via Portals to handle death #489
 
 # 02/14/2025
 ### Merged   
