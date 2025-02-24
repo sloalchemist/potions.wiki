@@ -1,3 +1,27 @@
+# 02/21/2025
+### Merged
+* Added three new potion effects: grey, gold, purple #225
+* Grafana: cloud #318 
+* LLM implementation #166 
+* Spawning new items for villager world #383
+* Getting world posted #451
+* Improving server test coverage & wiki page #373, #382
+* World refinement for Water World #355
+* Web app for mixing #348
+
+###_Working on for next week_*
+* Add more potions and refactor previous potions #225
+* Grafana: Expand metrics collecting, bug fixing #318 
+* Sound effects (tentative)
+* Server things for prod
+* Finish item spawning for Valoron #344
+* Client tests
+* Basic functionality for market stands #216
+* Item ownership #258 
+* Moving from static in client to work with world id #214
+* Adding default effects for potions not in recipe #442
+* Adding specialized resources attributes with affiliations #229
+
 # 02/14/2025
 ### Merged   
 * Local database table for Grafana dashboard #379
@@ -21,8 +45,7 @@
 * Market stand: Add functionality #378
 * Water world: Volcano #354, Appearance #355
 * Individual ownership #258
-   
-   
+      
 # 02/07/2025
 ### Merged
 * Got potions.gg hosted for villager world (deployed!)
