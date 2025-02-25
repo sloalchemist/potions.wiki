@@ -48,11 +48,27 @@ Advanced: *requires three ingredients (2 intermediate potions + a catalyst)*Â  Â
 | [Grey](https://github.com/sloalchemist/potions/wiki/Grey-Potion) | Orange + Black + Sands of Time | #8B7F6E |
 | [Bomb!](https://github.com/sloalchemist/potions/wiki/Bomb%21) | Black + Purple + Gun Powder | #614F79 |
 
-Unknown Potions: *A potion for which there is no existing recipe*
+Unknown Potions: *A potion for which there is no existing recipe* (Implemented with Issue #442)
 
-* Currently, potions crafted without following a recipe do nothing.
+* Similar Potions:
+    * If a potion is similar to an existing recipe, it will produce a similar effect with weakened results.
 
-> For the potions with no effect, a suggestion would be to take the RGB values and, by whatever value is greatest, have a general mundane, slightly helpful, or slightly negative effect. The effect could even hint at what a real recipe might be.
+* Random Potions:
+    * If a potion is far from any existing recipe, it will give a random effect from the following table:
+
+        | Effect       | Description                                                 |
+        |--------------|-------------------------------------------------------------|
+        | **heavy** | Temporarily receives a speed debuff.              |
+        | **harming** | Takes 20 damage or has health reduced to 1, whatever doesn't kill them. |
+        | **armor rot**| Temporarily reduces player defense value.          |
+        | **dull blade**| Temporarily reduces player attack value.           |
+        | **life drain**| Receive a slight reduction to their max health.      |
+        | **buff** | Receive a slight temporary buff to all stats.      |
+        | **stun** | Significant slow effect for a short period.          |
+        | **loose pocket**| Loses 5 gold.                                       |
+
+* Toxic Potions:
+    * If a potion is not a recipe and contains too much tar it will kill you.
 
 ## To Test Color Mixes
 
