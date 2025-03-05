@@ -24,4 +24,4 @@ The implementation of cheat codes (for debugging or whatever other reason) shoul
 2. Shouldn't interfere with any browser or OS shortcuts (so no alt-tab, ctrl + w, etc.)
 3. Should be easily changeable. Since the game design is everchanging there could be a new functionality that would make canonical sense to be used keys that may interfere with this shortcut in the future. So being able to change it would help.
 
-Hope this helps!
+Hope this helps! Good Luck!
